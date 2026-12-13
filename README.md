@@ -21,8 +21,8 @@ Developed for Python Laboratory coursework and project demonstration.
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Rohit-Pandey10/Clg-EvenetManagement.git
-cd Clg-EvenetManagement
+git clone https://github.com/Rohit-Pandey10/Clg-EventManagement.git
+cd Clg-EventManagement
 ```
 
 ### 2. Create and Activate Virtual Environment
@@ -80,7 +80,7 @@ Open your browser and navigate to: **http://127.0.0.1:8000/**
 ## 3. Project Structure
 
 ```
-PythonLab_MiniProject/
+Clg-EventManagement/
 ├── manage.py                     # Django management script
 ├── requirements.txt              # Project dependencies
 ├── sample_data.json              # Sample database fixture
@@ -204,12 +204,17 @@ python manage.py test
 
 Expected output:
 ```text
-Found 14 test(s).
+Found 17 test(s).
 Creating test database for alias 'default'...
-..............
+.................
 ----------------------------------------------------------------------
-Ran 14 tests in 6.638s
+Ran 17 tests in ...s
 
 OK
 Destroying test database for alias 'default'...
+```
+
+To run only the standalone desktop/SQLite test suite:
+```bash
+python test_cems.py
 ```
