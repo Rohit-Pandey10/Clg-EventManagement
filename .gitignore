@@ -12,6 +12,22 @@ env/
 *.swp
 *.swo
 
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment & local config
+.env
+.env.*
+!.env.example
+local_settings.py
+
+# Logs & test/coverage artifacts
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+
 # Staticfiles build
 staticfiles/
 
@@ -19,5 +35,8 @@ staticfiles/
 # db.sqlite3
 # college_events.db
 
-# Graphify
+# Graphify & agent scratch
 graphify-out/
+.claude/
+.cursor/
+.agents/
